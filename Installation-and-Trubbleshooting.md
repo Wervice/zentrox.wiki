@@ -37,6 +37,13 @@ bash install.bash
 > Copy relevant data in case you want to restore Zentrox later, i.e. after re-installing it.
 
 ## FAQ
+### Missing OTP secret
+When using OTP, Zentrox will create an OTP secret after the installation and on the first start of the server.
+The secret will be logged in the console and shown to you the first time you access the login page.
+When your re-start Zentrox, the secret will **not** be shown to you another time.
+In this case, you can find it by reading the key "otp_secret" in ~/zentrox_data/zentrox_store.toml.
+
+**Do not share this secret with anyone**
 ### Installing python packages failed
 This error may occur if pip3 could not install the required python modules for the FTP server (ftp.py).   
 You can fix this by installing the modules through your systems package manager.   
